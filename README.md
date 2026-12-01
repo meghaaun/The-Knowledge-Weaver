@@ -72,14 +72,14 @@ PDF Processing: PyPDF2
 Language: Python 3.9+
 
 📂 Project Structure
-AI-Learning-Buddy/
+The-Knowledge-Weaver/
 │
 ├── assets/
 │   ├── focus_done.mp3
 │   └── break_done.mp3
 │
-├── .env
-├── interactive_learning_buddy.py
+├── .gitignore
+├── knowledge_weaver.py
 ├── requirements.txt
 └── README.md
 
