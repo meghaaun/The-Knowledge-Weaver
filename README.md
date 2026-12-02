@@ -85,8 +85,8 @@ The-Knowledge-Weaver/
 
 🔑 Environment Setup
 1️⃣ Clone the Repository
-git clone https://github.com/your-username/AI-Learning-Buddy.git
-cd AI-Learning-Buddy
+git clone https://github.com/meghaaun/The-Knowledge-Weaver.git
+cd The-Knowledge-Weaver
 
 2️⃣ Create a Virtual Environment (Recommended)
 python -m venv venv
@@ -105,7 +105,7 @@ GEMINI_API_KEY=your_api_key_here
 🔐 Never commit your API key to GitHub.
 
 ▶️ Running the App
-streamlit run interactive_learning_buddy.py
+streamlit run knowledge_weaver.py
 
 
 The app will open in your browser automatically.
@@ -130,15 +130,25 @@ Internet connection required for AI features
 
 🛣️ Future Enhancements
 
-Quiz scoring & answer validation
+Interactive quiz scoring and answer validation.
 
-Chunked summarization for large documents
+Topic-wise performance tracking and learning analytics.
 
-Export summaries as PDF
+Adaptive learning recommendations based on student performance.
 
-User authentication & persistent storage
+MCQ-based assessments with conceptual, application-based, numerical, case-based and data-interpretation questions.
 
-Dark mode UI
+On-screen calculator and Excel-compatible spreadsheet workspace.
+
+Chunked summarization for large documents.
+
+Export summaries as PDF.
+
+User authentication and persistent storage.
+
+Interactive learning analytics dashboard.
+
+Dark mode UI.
 
 🤝 Contributing
 
@@ -156,5 +166,6 @@ I would like to express my sincere gratitude to the **EduTech Team** for their m
 
 Additional thanks to:
 - Streamlit Community  
-- Google Gemini API  
+- Google Gemini API
+- PyPDF2 contributors 
 - Open-source Python ecosystem
